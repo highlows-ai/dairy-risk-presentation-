@@ -1,2 +1,7 @@
-# dairy-risk-presentation-
-First version of powerpoint for dairy industry analysis on my project for Lifeway Foods
+# Dairy Risk Presentation Generator
+
+This project generates a PowerPoint presentation of key risks in dairy manufacturing using Python.
+
+## Setup
+
+Install dependencies:
